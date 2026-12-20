@@ -45,7 +45,8 @@ let sparks = '';
 for (let i = 0; i < 22; i++) {
   const x = 40 + rand() * (W - 80);
   const y = 20 + rand() * (H - 40);
-  sparks += sparkle(x.toFixed(0), y.toFixed(0), (3 + rand() * 6).toFixed(1), (rand() * 5).toFixed(2));
+  if (x > 45 && x < 700 && y > 45 && y < 320) { i--; continue; } // keep the text clear
+  sparks += sparkle(Math.round(x), Math.round(y), Math.round((3 + rand() * 6) * 10) / 10, (rand() * 5).toFixed(2));
 }
 
 // ---------- pixel hyacinth (the avatar flower) ----------
