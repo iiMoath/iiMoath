@@ -16,6 +16,12 @@ const FEATURED = [
     ar: 'مكتبة لتنقيح النص العربي وتوحيده للبحث والبوتات',
   },
   {
+    name: 'taqweem',
+    title: 'taqweem · تقويم',
+    en: ['Hijri (Umm al-Qura) & Gregorian date picker', 'web component. No dependencies, no build step.'],
+    ar: 'منتقي تاريخ هجري وميلادي كمكوّن ويب',
+  },
+  {
     name: 'unislide-ai',
     title: 'UniSlide AI',
     en: ['Translate & study university lecture slides', '(PDF · PPTX · images) with AI explanations.'],

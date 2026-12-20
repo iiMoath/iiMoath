@@ -68,7 +68,12 @@ const moath = {
 
 <p align="center">
   <a href="https://github.com/iiMoath/tanqeeh"><img src="https://raw.githubusercontent.com/iiMoath/iiMoath/output/repo-tanqeeh.svg" width="49%" alt="tanqeeh — Arabic text normalization toolkit"/></a>
+  <a href="https://github.com/iiMoath/taqweem"><img src="https://raw.githubusercontent.com/iiMoath/iiMoath/output/repo-taqweem.svg" width="49%" alt="taqweem — Hijri and Gregorian date picker"/></a>
   <a href="https://github.com/iiMoath/unislide-ai"><img src="https://raw.githubusercontent.com/iiMoath/iiMoath/output/repo-unislide-ai.svg" width="49%" alt="UniSlide AI — lecture slides translator"/></a>
+</p>
+
+<p align="center">
+  <a href="https://iimoath.github.io/taqweem/"><b>📅 Try the taqweem live demo</b></a>
 </p>
 
 <h2 align="center">📈 Activity · النشاط</h2>
