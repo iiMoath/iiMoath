@@ -106,11 +106,11 @@ function statsCard() {
   const colW = (W - 80) / metrics.length;
   const m = metrics
     .map(
-      (x, i) => `<g class="in" style="animation-delay:${0.1 + i * 0.12}s" transform="translate(${40 + i * colW},0)">
+      (x, i) => `<g transform="translate(${40 + i * colW},0)"><g class="in" style="animation-delay:${0.1 + i * 0.12}s">
       ${i ? `<line x1="0" y1="48" x2="0" y2="118" stroke="#a78bfa" stroke-opacity=".18"/>` : ''}
       <text x="${i ? 22 : 0}" y="92" class="v">${esc(x.v)}</text>
       <text x="${i ? 22 : 0}" y="58" class="l">${esc(x.l.toUpperCase())}</text>
-      <text x="${i ? 22 : 0}" y="116" class="s">${esc(x.s)}</text></g>`
+      <text x="${i ? 22 : 0}" y="116" class="s">${esc(x.s)}</text></g></g>`
     )
     .join('');
 
