@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://devhive.sa"><img src="assets/banner.svg" alt="Moath · معاذ — Founder of DevHive" width="100%"/></a>
+<a href="https://devhive.sa"><img src="assets/banner.svg" alt="Moath — Founder of DevHive" width="100%"/></a>
 
 <a href="https://github.com/iiMoath">
   <img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Founder+of+DevHive+%F0%9F%90%9D;Arabic-first+Discord+bots;AI+tools+that+build%2C+test+%26+host+bots;Next.js+%C2%B7+Node.js+%C2%B7+Supabase+%C2%B7+Python" alt="Typing intro"/>

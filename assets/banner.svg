@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Moath · معاذ — Founder of DevHive">
-<title>Moath · معاذ — Founder of DevHive</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Moath — Founder of DevHive">
+<title>Moath — Founder of DevHive</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0b0918"/>
@@ -62,8 +62,7 @@
     <text class="t" x="98" y="79.5" font-size="14" font-weight="600" letter-spacing="2.2" fill="#ddd6fe">FOUNDER · DEVHIVE</text>
   </g>
   <g class="in d2">
-    <text class="t" x="60" y="168" font-size="84" font-weight="800" letter-spacing="-2" fill="url(#title)">Moath</text>
-    <text class="t" x="362" y="166" font-size="58" font-weight="700" fill="#a78bfa" fill-opacity=".9">معاذ</text>
+    <text class="t" x="60" y="170" font-size="92" font-weight="800" letter-spacing="-2.5" fill="url(#title)">Moath</text>
   </g>
   <rect class="in d3" x="64" y="190" width="340" height="3" rx="1.5" fill="url(#line)"/>
   <text class="t in d3" x="64" y="228" font-size="22" font-weight="500" fill="#e9e4ff">Building Arabic-first Discord bots, AI tools &amp; web experiences.</text>
